@@ -1,0 +1,23 @@
+{
+    "name": "survos/openverse-bundle",
+    "description": "Symfony integration for the Openverse media discovery client",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "survos/kit-bundle": "^2.5",
+        "survos/openverse-client": "^2.5",
+        "symfony/config": "^8.1",
+        "symfony/http-kernel": "^8.1",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/framework-bundle": "^8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13"
+    },
+    "autoload": {
+        "psr-4": {
+            "Survos\\OpenverseBundle\\": "src/"
+        }
+    }
+}
